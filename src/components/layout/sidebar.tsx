@@ -11,7 +11,7 @@ import {
   SidebarMenuButton,
 } from '@/components/ui/sidebar';
 import { TradeFlashLogo } from '@/components/icons/logo';
-import { LayoutDashboard, Wallet, Settings, LogOut } from 'lucide-react';
+import { LayoutDashboard, Wallet, Settings, LogOut, Shield } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '../ui/avatar';
 import { Separator } from '../ui/separator';
 
@@ -21,6 +21,7 @@ export function AppSidebar() {
   const menuItems = [
     { href: '/', label: 'Dashboard', icon: LayoutDashboard },
     { href: '/portfolio', label: 'Portfolio', icon: Wallet },
+    { href: '/admin', label: 'Admin', icon: Shield },
   ];
 
   return (
