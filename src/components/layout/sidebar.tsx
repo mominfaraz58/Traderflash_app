@@ -19,7 +19,7 @@ export function AppSidebar() {
   const pathname = usePathname();
 
   const menuItems = [
-    { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
+    { href: '/', label: 'Dashboard', icon: LayoutDashboard },
     { href: '/portfolio', label: 'Portfolio', icon: Wallet },
   ];
 
@@ -60,10 +60,10 @@ export function AppSidebar() {
                 </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
-                <Link href="/" legacyBehavior passHref>
-                    <SidebarMenuButton tooltip="Log Out">
+                <Link href="/signup" legacyBehavior passHref>
+                    <SidebarMenuButton tooltip="Sign Up">
                         <LogOut />
-                        <span>Log Out</span>
+                        <span>Sign Up</span>
                     </SidebarMenuButton>
                 </Link>
             </SidebarMenuItem>
